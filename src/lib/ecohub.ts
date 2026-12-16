@@ -8,9 +8,9 @@
 // ============================================================
 
 export const ENV_URLS: Record<string, string> = {
-  Development: "https://dev-ecohub-services-api.azure-api.net",
-  Test: "https://test-ecohub-services-api.azure-api.net",
-  Staging: "https://stg-ecohub-services-api.azure-api.net",
+  Development: "https://apim-ehe-services-dev-sno.azure-api.net",
+  Test: "https://apim-ehe-services-test-sno.azure-api.net",
+  Staging: "https://apim-ehe-services-stg-sno.azure-api.net",
   IAT: "https://services.test-myecohub.ch",
   Production: "https://services.myecohub.ch",
 };
